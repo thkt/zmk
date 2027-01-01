@@ -3,6 +3,10 @@
 #include <dt-bindings/zmk/input_transform.h>
 #include <physical_layouts.dtsi>
 
+&p25q16h {
+    zephyr,pm-device-runtime-auto;
+};
+
 / {
     chosen {
         zmk,physical-layout = &physical_layout0;
